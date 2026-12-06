@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0E111B</color>
+    <color name="surface_card">#171C2C</color>
+    <color name="surface_elevated">#21283F</color>
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_purple">#7C4DFF</color>
+    <color name="accent_green">#00E676</color>
+    <color name="accent_orange">#FF9100</color>
+    <color name="accent_red">#FF5252</color>
+    <color name="text_primary">#F5F7FA</color>
+    <color name="text_secondary">#9BA6BF</color>
+    <color name="divider_dark">#2A324B</color>
+    <color name="os_android7">#FF7043</color>
+    <color name="os_android10">#26C6DA</color>
+    <color name="os_android12">#B388FF</color>
+    <color name="terminal_bg">#080A0F</color>
+    <color name="terminal_green">#39FF14</color>
+</resources>

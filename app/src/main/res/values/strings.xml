@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VPhoneSim</string>
+    <string name="subtitle_hub">Multi-OS Virtual Android (7 / 10 / 12) + Native Engine</string>
+    <string name="create_instance">New Instance</string>
+</resources>
